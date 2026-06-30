@@ -1,0 +1,17 @@
+deepspeed==0.9.3
+torch==2.0.1
+transformers==4.31.0
+datasets==2.14.6
+modelscope==1.13.3
+accelerate
+tiktoken
+einops
+transformers_stream_generator
+scipy
+peft
+bitsandbytes  
+Pillow
+huggingface_hub
+numpy
+pytz
+typed-argument-parser
